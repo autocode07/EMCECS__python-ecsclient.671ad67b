@@ -12,29 +12,6 @@ class ECSClientException(Exception):
     HTTP status code returned (http_status_code).
     """
 
-    def __init__(self, message, ecs_code=None, ecs_retryable=None, ecs_description='',
-                 ecs_details='', http_scheme='', http_host='', http_port='',
-                 http_path='', http_query='', http_status=None, http_reason='',
-                 http_response_content='', http_response_headers=None):
-        """
-        This is a custom ECSClientException class to handle API error responses
-        """
-        super(ECSClientException, self).__init__(message)
-        self.message = message
-        self.ecs_code = ecs_code
-        self.ecs_retryable = ecs_retryable
-        self.ecs_description = ecs_description
-        self.ecs_details = ecs_details
-        self.http_scheme = http_scheme
-        self.http_host = http_host
-        self.http_port = http_port
-        self.http_path = http_path
-        self.http_query = http_query
-        self.http_status = http_status
-        self.http_reason = http_reason
-        self.http_response_content = http_response_content
-        self.http_response_headers = http_response_headers
-
     @classmethod
     def from_response(cls, resp, message=None):
         code = None

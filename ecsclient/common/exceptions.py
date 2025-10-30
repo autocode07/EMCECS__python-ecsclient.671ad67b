@@ -4,7 +4,7 @@ from six.moves import urllib
 from ecsclient.common import error_codes
 
 
-class ECSClientException(Exception):
+class ECSClientException():
     """
     This is a custom ECSClientException Exception class to better handle
     errors that ECSClientException can return in HTML format rather than JSON.
